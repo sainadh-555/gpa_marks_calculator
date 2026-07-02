@@ -113,16 +113,16 @@ if st.button("Calculate Result", type="primary"):
         st.success("Calculations applied successfully!")
         
         st.subheader("Individual Subject Grades")
-        st.write(f"**PSUP Grade:** {psup_grade}")
-        st.write(f"**TEC Grade:** {tec_grade}")
-        st.write(f"**EP Grade:** {ep_grade}")
-        st.write(f"**EGD Grade:** {egd_grade}")
-        st.write(f"**ES Grade:** {es_grade}")
-        st.write(f"**CS Grade:** {cs_grade}")
-        st.write(f"**CODE Grade:** {code_grade}")
+        st.write(f"**PSUP Grade:** {psup_grade/10}")
+        st.write(f"**TEC Grade:** {tec_grade/10}")
+        st.write(f"**EP Grade:** {ep_grade/10}")
+        st.write(f"**EGD Grade:** {egd_grade/10}")
+        st.write(f"**ES Grade:** {es_grade/10}")
+        st.write(f"**CS Grade:** {cs_grade/10}")
+        st.write(f"**CODE Grade:** {code_grade/10}")
         
         st.subheader("Final Result")
-        st.info(f"**Final Grade:** {final_grade}")
+        st.info(f"**Final Grade:** {final_grade}/20 = {final_grade/20}")
         
     except ValueError:
         st.error("Invalid input! Please make sure you have entered valid numbers for the marks.")
