@@ -122,7 +122,7 @@ if st.button("Calculate Result", type="primary"):
         st.write(f"**CODE Grade:** {code_grade/10}")
         
         st.subheader("Final Result")
-        st.info(f"**Final Grade:** {final_grade}/20 = {final_grade/20}")
+        st.info(f"**Final Grade:** {final_grade/20}")
         
     except ValueError:
         st.error("Invalid input! Please make sure you have entered valid numbers for the marks.")
