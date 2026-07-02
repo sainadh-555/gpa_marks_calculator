@@ -99,30 +99,30 @@ if st.button("Calculate Result", type="primary"):
         # -------------------------------------------------------------
         # TODO: Add your calculations here using the float variables above!
         # Example calculation for subject grades:
-        psup_grade = (psup_internal + (psup_lab*(16/40))+(psup_sem*(24/60)))
-        tec_grade = (tec_internal + (tec_lab*(16/40))+(tec_sem*(24/60)))
-        ep_grade = (ep_internal + (ep_lab*(16/40))+(ep_sem*(24/60)))
-        egd_grade = (egd_internal + egd_lab)
-        es_grade = (es_internal + es_lab)
-        cs_grade = (cs_internal + cs_lab)
-        code_grade = (code_internal + (code_sem*40/60))
+        psup_grade = ((psup_internal + (psup_lab*(16/40))+(psup_sem*(24/60))))/10
+        tec_grade = ((tec_internal + (tec_lab*(16/40))+(tec_sem*(24/60))))/10
+        ep_grade = ((ep_internal + (ep_lab*(16/40))+(ep_sem*(24/60))))/10
+        egd_grade = ((egd_internal + egd_lab))/10
+        es_grade = ((es_internal + es_lab))/10
+        cs_grade = ((cs_internal + cs_lab))/10
+        code_grade = ((code_internal + (code_sem*40/60)))/10
         
-        final_grade = (4*(ep_grade + code_grade)) +(3*(psup_grade + es_grade + egd_grade)) + (2*(tec_grade)) + (1*(cs_grade))
+        final_grade = ((4*(ep_grade + code_grade)) +(3*(psup_grade + es_grade + egd_grade)) + (2*(tec_grade)) + (1*(cs_grade)))/20
         # -------------------------------------------------------------
         
         st.success("Calculations applied successfully!")
         
         st.subheader("Individual Subject Grades")
-        st.write(f"**PSUP Grade:** {psup_grade/10}")
-        st.write(f"**TEC Grade:** {tec_grade/10}")
-        st.write(f"**EP Grade:** {ep_grade/10}")
-        st.write(f"**EGD Grade:** {egd_grade/10}")
-        st.write(f"**ES Grade:** {es_grade/10}")
-        st.write(f"**CS Grade:** {cs_grade/10}")
-        st.write(f"**CODE Grade:** {code_grade/10}")
+        st.write(f"**PSUP Grade:** {psup_grade}")
+        st.write(f"**TEC Grade:** {tec_grade}")
+        st.write(f"**EP Grade:** {ep_grade}")
+        st.write(f"**EGD Grade:** {egd_grade}")
+        st.write(f"**ES Grade:** {es_grade}")
+        st.write(f"**CS Grade:** {cs_grade}")
+        st.write(f"**CODE Grade:** {code_grade}")
         
         st.subheader("Final Result")
-        st.info(f"**Final Grade:** {final_grade/20}")
+        st.info(f"**Final Grade:** {final_grade}")
         
     except ValueError:
         st.error("Invalid input! Please make sure you have entered valid numbers for the marks.")
